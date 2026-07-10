@@ -1,0 +1,6 @@
+{
+  "name": "Room Organizer & Declutter AI",
+  "description": "Upload photos of your rooms to get AI-powered decluttering plans, interactive organization checklists, and chat with a professional organizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
